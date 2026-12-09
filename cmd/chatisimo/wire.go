@@ -12,15 +12,15 @@ import (
 	"github.com/jackc/pgx/v5/pgxpool"
 	"golang.org/x/sync/errgroup"
 
-	"github.com/HectorVeraO/chatisimo/internal/capitime"
-	"github.com/HectorVeraO/chatisimo/internal/discord"
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
-	"github.com/HectorVeraO/chatisimo/internal/platform/config"
-	"github.com/HectorVeraO/chatisimo/internal/platform/db"
-	"github.com/HectorVeraO/chatisimo/internal/platform/jobs"
-	"github.com/HectorVeraO/chatisimo/internal/platform/llm"
-	"github.com/HectorVeraO/chatisimo/internal/platform/logging"
-	"github.com/HectorVeraO/chatisimo/internal/uccalendar"
+	"github.com/codigos-cruzados/chatisimo/internal/capitime"
+	"github.com/codigos-cruzados/chatisimo/internal/discord"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/config"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/db"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/jobs"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/llm"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/logging"
+	"github.com/codigos-cruzados/chatisimo/internal/uccalendar"
 )
 
 // migrationSources lists every schema the binary owns, in apply order.

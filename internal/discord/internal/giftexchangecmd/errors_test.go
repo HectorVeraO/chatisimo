@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/giftexchangecmd"
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/giftexchangecmd"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
 )
 
 const testReference = "01a16eec-90c4-701c-a17c-6d3c5a3b3c1d"

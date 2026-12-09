@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/HectorVeraO/chatisimo/internal/fakediscord"
+	"github.com/codigos-cruzados/chatisimo/internal/fakediscord"
 )
 
 const unauthorizedBody = `{"code":0,"message":"401: Unauthorized"}`

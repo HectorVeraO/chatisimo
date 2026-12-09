@@ -12,8 +12,8 @@ import (
 	"github.com/jackc/pgx/v5/pgxpool"
 	"golang.org/x/sync/singleflight"
 
-	"github.com/HectorVeraO/chatisimo/internal/uccalendar/internal/espn"
-	"github.com/HectorVeraO/chatisimo/internal/uccalendar/internal/store"
+	"github.com/codigos-cruzados/chatisimo/internal/uccalendar/internal/espn"
+	"github.com/codigos-cruzados/chatisimo/internal/uccalendar/internal/store"
 )
 
 const releaseAlertTimeout = 5 * time.Second

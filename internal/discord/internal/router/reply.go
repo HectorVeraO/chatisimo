@@ -8,7 +8,7 @@ import (
 	"github.com/disgoorg/disgo/discord"
 	"github.com/disgoorg/disgo/rest"
 
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/render"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/render"
 )
 
 // RESTError is Discord's answer to a reply, reduced to the HTTP status and the Discord error

@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/db"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/db"
 )
 
 // TemplateNameFor exposes the template name a set of sources maps to.

@@ -3,8 +3,8 @@ package giftexchange
 import (
 	"fmt"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange/internal/store"
-	"github.com/HectorVeraO/chatisimo/internal/platform/db"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange/internal/store"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/db"
 )
 
 // MigrationSource returns the goose source of schema giftexchange for db.Migrate and pgtest.

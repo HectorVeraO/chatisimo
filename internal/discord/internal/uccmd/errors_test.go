@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/uccmd"
-	"github.com/HectorVeraO/chatisimo/internal/uccalendar"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/uccmd"
+	"github.com/codigos-cruzados/chatisimo/internal/uccalendar"
 )
 
 func TestTryMapErrorInMapsUCCalendarErrorsAndSkipsOthers(t *testing.T) {

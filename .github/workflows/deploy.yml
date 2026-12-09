@@ -24,8 +24,8 @@ jobs:
   deploy:
     name: deploy
     runs-on: ubuntu-latest
-    # The WIF provider accepts tokens only from the production environment on refs/tags/v* or
-    # refs/heads/master (workflow_dispatch rollback).
+    # The WIF provider accepts tokens only from repository 1424930874, actor HectorVeraO
+    # (34222278), environment production, deploy.yml, and refs/tags/v* push or master dispatch.
     environment: production
     permissions:
       contents: write

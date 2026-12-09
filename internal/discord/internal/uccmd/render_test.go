@@ -10,8 +10,8 @@ import (
 
 	"github.com/disgoorg/disgo/discord"
 
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/uccmd"
-	"github.com/HectorVeraO/chatisimo/internal/uccalendar"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/uccmd"
+	"github.com/codigos-cruzados/chatisimo/internal/uccalendar"
 )
 
 const testFriendID = "100000000000000001"

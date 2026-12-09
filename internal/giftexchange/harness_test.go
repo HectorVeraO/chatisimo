@@ -17,8 +17,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
-	"github.com/HectorVeraO/chatisimo/internal/platform/jobs"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/jobs"
 )
 
 // Fake snowflakes the tests name directly. Tests that need a fresh identity use newSubject.

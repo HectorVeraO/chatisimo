@@ -15,8 +15,8 @@ import (
 
 	"go.uber.org/goleak"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/crypto"
-	"github.com/HectorVeraO/chatisimo/internal/platform/pgtest"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/crypto"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/pgtest"
 )
 
 var (

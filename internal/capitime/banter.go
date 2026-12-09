@@ -10,7 +10,7 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/HectorVeraO/chatisimo/internal/capitime/internal/templates"
+	"github.com/codigos-cruzados/chatisimo/internal/capitime/internal/templates"
 )
 
 const (

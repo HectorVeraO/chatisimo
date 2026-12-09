@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/HectorVeraO/chatisimo/internal/fakediscord"
+	"github.com/codigos-cruzados/chatisimo/internal/fakediscord"
 )
 
 const ucSchedulePath = "/apis/site/v2/sports/soccer/all/teams/885/schedule"

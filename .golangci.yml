@@ -37,7 +37,7 @@ linters:
           deny:
             - pkg: github.com/disgoorg
               desc: domain modules must not depend on disgo; use internal/discord
-            - pkg: github.com/HectorVeraO/chatisimo/internal/discord
+            - pkg: github.com/codigos-cruzados/chatisimo/internal/discord
               desc: domain modules must not import the Discord client adapter
         # Platform: shared technical pieces, never modules, adapters or client code.
         platform:
@@ -45,12 +45,12 @@ linters:
           files:
             - "**/internal/platform/**/*.go"
           deny:
-            - pkg: github.com/HectorVeraO/chatisimo/internal
+            - pkg: github.com/codigos-cruzados/chatisimo/internal
               desc: internal/platform must not import modules or client adapters
             - pkg: github.com/disgoorg
               desc: internal/platform holds no Discord client code
           allow:
-            - github.com/HectorVeraO/chatisimo/internal/platform
+            - github.com/codigos-cruzados/chatisimo/internal/platform
         # Migrations and the River client are built only in platform.
         infra-in-platform:
           list-mode: lax
@@ -73,7 +73,7 @@ linters:
             - "$all"
             - "!$test"
           deny:
-            - pkg: github.com/HectorVeraO/chatisimo/internal/platform/pgtest
+            - pkg: github.com/codigos-cruzados/chatisimo/internal/platform/pgtest
               desc: pgtest is test infrastructure; import it from _test.go files only
         # Who may import the fake: test files, cmd/fakediscord and the fake itself.
         fakediscord-importers:
@@ -84,7 +84,7 @@ linters:
             - "!**/cmd/fakediscord/**"
             - "!**/internal/fakediscord/**"
           deny:
-            - pkg: github.com/HectorVeraO/chatisimo/internal/fakediscord
+            - pkg: github.com/codigos-cruzados/chatisimo/internal/fakediscord
               desc: the fake Discord is test infrastructure; only tests, cmd/fakediscord and e2e import it
         # The fake depends on nothing it fakes for; disgo only in its tests.
         fakediscord:
@@ -93,12 +93,12 @@ linters:
             - "**/internal/fakediscord/**/*.go"
             - "!$test"
           deny:
-            - pkg: github.com/HectorVeraO/chatisimo
+            - pkg: github.com/codigos-cruzados/chatisimo
               desc: internal/fakediscord must not import other packages of this repository
             - pkg: github.com/disgoorg
               desc: the fake's production code uses the standard library and gorilla/websocket only
           allow:
-            - github.com/HectorVeraO/chatisimo/internal/fakediscord
+            - github.com/codigos-cruzados/chatisimo/internal/fakediscord
     revive:
       rules:
         - name: exported
@@ -120,7 +120,7 @@ formatters:
   settings:
     goimports:
       local-prefixes:
-        - github.com/HectorVeraO/chatisimo
+        - github.com/codigos-cruzados/chatisimo
 
 issues:
   max-issues-per-linter: 0

@@ -6,9 +6,9 @@ import (
 	"testing"
 	"time"
 
-	appdiscord "github.com/HectorVeraO/chatisimo/internal/discord"
-	"github.com/HectorVeraO/chatisimo/internal/fakediscord"
-	"github.com/HectorVeraO/chatisimo/internal/uccalendar"
+	appdiscord "github.com/codigos-cruzados/chatisimo/internal/discord"
+	"github.com/codigos-cruzados/chatisimo/internal/fakediscord"
+	"github.com/codigos-cruzados/chatisimo/internal/uccalendar"
 )
 
 func mustLoadSantiago(t *testing.T) *time.Location {

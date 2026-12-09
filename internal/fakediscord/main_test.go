@@ -15,7 +15,7 @@ import (
 
 	"go.uber.org/goleak"
 
-	"github.com/HectorVeraO/chatisimo/internal/fakediscord"
+	"github.com/codigos-cruzados/chatisimo/internal/fakediscord"
 )
 
 // Synthetic fixed IDs shared by the tests.

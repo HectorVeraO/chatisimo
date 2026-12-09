@@ -7,7 +7,7 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/llm"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/llm"
 )
 
 const (

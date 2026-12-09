@@ -10,7 +10,7 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/riverqueue/river"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange/internal/store/db"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange/internal/store/db"
 )
 
 // The outcomes a finished notification row records.

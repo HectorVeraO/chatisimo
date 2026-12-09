@@ -10,8 +10,8 @@ import (
 	"github.com/disgoorg/disgo/handler"
 	"github.com/disgoorg/snowflake/v2"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
-	"github.com/HectorVeraO/chatisimo/internal/platform/i18n"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/i18n"
 )
 
 // Interaction kinds, as RequestLog logs them.

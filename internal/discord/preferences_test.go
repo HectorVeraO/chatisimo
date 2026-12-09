@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/HectorVeraO/chatisimo/internal/fakediscord"
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/fakediscord"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
 )
 
 const (

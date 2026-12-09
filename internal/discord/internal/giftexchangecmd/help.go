@@ -6,7 +6,7 @@ import (
 	"github.com/disgoorg/disgo/discord"
 	"github.com/disgoorg/disgo/handler"
 
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/router"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/router"
 )
 
 // helpText is the lead line followed by one line per verb, in the order of the trees.

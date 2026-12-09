@@ -12,7 +12,7 @@ import (
 
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/llm"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/llm"
 )
 
 // Timezone is the IANA timezone name used for all Capi Time arrival calculations.

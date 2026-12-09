@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/HectorVeraO/chatisimo/internal/capitime"
-	"github.com/HectorVeraO/chatisimo/internal/fakediscord"
-	"github.com/HectorVeraO/chatisimo/internal/platform/llm"
+	"github.com/codigos-cruzados/chatisimo/internal/capitime"
+	"github.com/codigos-cruzados/chatisimo/internal/fakediscord"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/llm"
 )
 
 const (

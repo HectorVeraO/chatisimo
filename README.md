@@ -1,6 +1,6 @@
 # Chatisimo
 
-[![CI](https://github.com/HectorVeraO/chatisimo/actions/workflows/ci.yml/badge.svg)](https://github.com/HectorVeraO/chatisimo/actions/workflows/ci.yml)
+[![CI](https://github.com/codigos-cruzados/chatisimo/actions/workflows/ci.yml/badge.svg)](https://github.com/codigos-cruzados/chatisimo/actions/workflows/ci.yml)
 [![Security: Trivy](https://img.shields.io/badge/security-Trivy-blue.svg)](https://trivy.dev/)
 [![Security: gitleaks](https://img.shields.io/badge/security-gitleaks-blue.svg)](https://github.com/gitleaks/gitleaks)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)

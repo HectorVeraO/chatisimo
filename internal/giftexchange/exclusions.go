@@ -8,7 +8,7 @@ import (
 
 	"github.com/jackc/pgx/v5"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange/internal/store/db"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange/internal/store/db"
 )
 
 // Exclusions lists the stored directed exclusions. Organizer only; any state but Cancelled.

@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/i18n"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/i18n"
 )
 
 func TestSupportedLocalesReturnsENUSAndESCL(t *testing.T) {

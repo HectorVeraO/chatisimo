@@ -4,7 +4,7 @@ import (
 	"github.com/disgoorg/disgo/discord"
 	"github.com/disgoorg/omit"
 
-	"github.com/HectorVeraO/chatisimo/internal/capitime"
+	"github.com/codigos-cruzados/chatisimo/internal/capitime"
 )
 
 // Command names and router paths for Capi Time configuration.

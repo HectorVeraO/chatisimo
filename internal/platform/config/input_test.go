@@ -7,7 +7,7 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/config"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/config"
 )
 
 func TestParseInput(t *testing.T) {

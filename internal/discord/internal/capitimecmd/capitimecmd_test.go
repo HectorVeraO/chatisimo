@@ -9,8 +9,8 @@ import (
 
 	"github.com/disgoorg/disgo/discord"
 
-	"github.com/HectorVeraO/chatisimo/internal/capitime"
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/capitimecmd"
+	"github.com/codigos-cruzados/chatisimo/internal/capitime"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/capitimecmd"
 )
 
 func mustUnmarshalSlashData(t *testing.T, raw string) discord.SlashCommandInteractionData {

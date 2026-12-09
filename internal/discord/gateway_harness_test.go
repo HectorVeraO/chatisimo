@@ -8,9 +8,9 @@ import (
 	"strings"
 	"testing"
 
-	appdiscord "github.com/HectorVeraO/chatisimo/internal/discord"
-	"github.com/HectorVeraO/chatisimo/internal/fakediscord"
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
+	appdiscord "github.com/codigos-cruzados/chatisimo/internal/discord"
+	"github.com/codigos-cruzados/chatisimo/internal/fakediscord"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
 )
 
 // harness is a world with the module, the notifier and the adapter wired together, connected

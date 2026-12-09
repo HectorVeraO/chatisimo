@@ -18,9 +18,9 @@ import (
 	"github.com/riverqueue/river"
 	"go.uber.org/goleak"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/db"
-	"github.com/HectorVeraO/chatisimo/internal/platform/jobs"
-	"github.com/HectorVeraO/chatisimo/internal/platform/pgtest"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/db"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/jobs"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/pgtest"
 )
 
 const (

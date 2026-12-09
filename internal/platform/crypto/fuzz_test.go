@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/crypto"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/crypto"
 )
 
 func FuzzParseMasterKey(f *testing.F) {

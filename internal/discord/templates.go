@@ -1,6 +1,6 @@
 package discord
 
-import "github.com/HectorVeraO/chatisimo/internal/discord/internal/uccmd"
+import "github.com/codigos-cruzados/chatisimo/internal/discord/internal/uccmd"
 
 // Runtime setting keys in platform.setting for Universidad Catolica Discord message templates.
 const (

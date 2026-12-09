@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/HectorVeraO/chatisimo/internal/capitime"
+	"github.com/codigos-cruzados/chatisimo/internal/capitime"
 )
 
 // RenderConfigShow formats the ephemeral reply text for /capitime-config show.

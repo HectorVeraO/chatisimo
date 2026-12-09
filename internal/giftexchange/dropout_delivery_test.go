@@ -3,7 +3,7 @@ package giftexchange_test
 import (
 	"testing"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
 )
 
 // assertDeliveredNoticeRules checks the confidentiality rules of every captured notification: a

@@ -3,7 +3,7 @@ package giftexchangecmd
 import (
 	"strings"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
 )
 
 // action names what a component or modal does. It is the first segment of a custom ID.

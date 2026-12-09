@@ -7,8 +7,8 @@ import (
 	"github.com/disgoorg/disgo/discord"
 	"github.com/disgoorg/disgo/handler"
 
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/render"
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/router"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/render"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/router"
 )
 
 func (h *Handlers) registerAssignment(r *router.Router) {

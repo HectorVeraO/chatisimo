@@ -11,8 +11,8 @@ import (
 	"github.com/jackc/pgx/v5/pgtype"
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange/internal/store/db"
-	"github.com/HectorVeraO/chatisimo/internal/platform/jobs"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange/internal/store/db"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/jobs"
 )
 
 // Deps are the module's collaborators. Every field is required.

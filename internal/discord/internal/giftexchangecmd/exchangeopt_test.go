@@ -14,8 +14,8 @@ import (
 
 	"github.com/disgoorg/disgo/discord"
 
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/router"
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/router"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
 )
 
 // stubService satisfies Service for tests of code that never calls the module.

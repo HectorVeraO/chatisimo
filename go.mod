@@ -1,4 +1,4 @@
-module github.com/HectorVeraO/chatisimo
+module github.com/codigos-cruzados/chatisimo
 
 go 1.27.3
 

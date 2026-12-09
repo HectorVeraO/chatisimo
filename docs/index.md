@@ -8,4 +8,4 @@ Chatisimo is Chatolandia's open-source Discord application for secret gift excha
 
 - [Terms of Service](./terms)
 - [Privacy Policy](./privacy)
-- [Source Repository](https://github.com/HectorVeraO/chatisimo)
+- [Source Repository](https://github.com/codigos-cruzados/chatisimo)

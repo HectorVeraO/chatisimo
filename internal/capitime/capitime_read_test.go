@@ -10,7 +10,7 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/HectorVeraO/chatisimo/internal/capitime"
+	"github.com/codigos-cruzados/chatisimo/internal/capitime"
 )
 
 const evaluatedLogMessage = "capi time message evaluated"

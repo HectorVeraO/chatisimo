@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
 )
 
 func TestTypedErrorsMatchTheirSentinels(t *testing.T) {

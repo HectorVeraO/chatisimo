@@ -3,8 +3,8 @@ package capitimecmd
 import (
 	"errors"
 
-	"github.com/HectorVeraO/chatisimo/internal/capitime"
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/router"
+	"github.com/codigos-cruzados/chatisimo/internal/capitime"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/router"
 )
 
 const (

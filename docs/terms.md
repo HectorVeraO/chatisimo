@@ -6,7 +6,7 @@ title: Terms of Service
 
 **Effective date:** November 1, 2026
 
-These Terms of Service ("Terms") govern your use of the **Chatisimo** Discord application ("the Bot", "the Service"), operated from the open-source project at [github.com/HectorVeraO/chatisimo](https://github.com/HectorVeraO/chatisimo). By inviting Chatisimo to a Discord server or invoking any of its slash commands or interactive components, you agree to these Terms.
+These Terms of Service ("Terms") govern your use of the **Chatisimo** Discord application ("the Bot", "the Service"), operated from the open-source project at [github.com/codigos-cruzados/chatisimo](https://github.com/codigos-cruzados/chatisimo). By inviting Chatisimo to a Discord server or invoking any of its slash commands or interactive components, you agree to these Terms.
 
 ## 1. Relationship to Discord
 
@@ -47,7 +47,7 @@ AI-generated phrasing and public sports-schedule data (sourced from ESPN) may oc
 
 ## 6. Service Availability and Modifications
 
-Chatisimo is open-source software licensed under the [MIT License](https://github.com/HectorVeraO/chatisimo/blob/master/LICENSE) and operated on a best-effort basis. We may update, suspend, or discontinue features or the hosted Bot instance at any time without prior notice.
+Chatisimo is open-source software licensed under the [MIT License](https://github.com/codigos-cruzados/chatisimo/blob/master/LICENSE) and operated on a best-effort basis. We may update, suspend, or discontinue features or the hosted Bot instance at any time without prior notice.
 
 ## 7. Disclaimer of Warranties and Limitation of Liability
 
@@ -59,8 +59,8 @@ We may revise these Terms when features change. Updated Terms take effect when p
 
 ## 9. Contact
 
-For questions about these Terms, abuse reports, or support requests, open an issue at [github.com/HectorVeraO/chatisimo/issues](https://github.com/HectorVeraO/chatisimo/issues).
+For questions about these Terms, abuse reports, or support requests, open an issue at [github.com/codigos-cruzados/chatisimo/issues](https://github.com/codigos-cruzados/chatisimo/issues).
 
 ---
 
-[Home](./) · [Privacy Policy](./privacy) · [GitHub Repository](https://github.com/HectorVeraO/chatisimo)
+[Home](./) · [Privacy Policy](./privacy) · [GitHub Repository](https://github.com/codigos-cruzados/chatisimo)

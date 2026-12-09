@@ -13,7 +13,7 @@ import (
 
 	"go.uber.org/goleak"
 
-	"github.com/HectorVeraO/chatisimo/internal/uccalendar/internal/espn"
+	"github.com/codigos-cruzados/chatisimo/internal/uccalendar/internal/espn"
 )
 
 func TestMain(m *testing.M) {

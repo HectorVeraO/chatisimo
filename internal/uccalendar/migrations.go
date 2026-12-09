@@ -3,8 +3,8 @@ package uccalendar
 import (
 	"fmt"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/db"
-	"github.com/HectorVeraO/chatisimo/internal/uccalendar/internal/store"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/db"
+	"github.com/codigos-cruzados/chatisimo/internal/uccalendar/internal/store"
 )
 
 // MigrationSource returns the goose source of schema uccalendar for db.Migrate and pgtest.

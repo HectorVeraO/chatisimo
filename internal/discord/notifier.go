@@ -17,12 +17,12 @@ import (
 	"github.com/disgoorg/disgo/rest"
 	"github.com/disgoorg/snowflake/v2"
 
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/giftexchangecmd"
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/render"
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/uccmd"
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
-	"github.com/HectorVeraO/chatisimo/internal/platform/config"
-	"github.com/HectorVeraO/chatisimo/internal/uccalendar"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/giftexchangecmd"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/render"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/uccmd"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/config"
+	"github.com/codigos-cruzados/chatisimo/internal/uccalendar"
 )
 
 const (

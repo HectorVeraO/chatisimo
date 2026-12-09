@@ -7,7 +7,7 @@ import (
 
 	"github.com/disgoorg/disgo/handler"
 
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/router"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/router"
 )
 
 // Handlers is the handler set of the giftexchange feature.

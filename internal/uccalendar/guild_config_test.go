@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/HectorVeraO/chatisimo/internal/uccalendar"
+	"github.com/codigos-cruzados/chatisimo/internal/uccalendar"
 )
 
 func TestGuildConfigAuthorizationValidationAndCrossGuildIsolation(t *testing.T) {

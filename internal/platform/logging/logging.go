@@ -5,7 +5,7 @@ import (
 	"io"
 	"log/slog"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/config"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/config"
 )
 
 // New returns the process logger: JSON at Info for production, text at Debug for local. Any
