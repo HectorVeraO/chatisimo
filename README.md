@@ -12,7 +12,7 @@ Chatisimo is Chatolandia's platform, written in Go.
 | Tool | Version | Notes |
 |---|---|---|
 | [mise](https://mise.jdx.dev/) | Any recent release | Installs the tools below from `mise.toml`, except Docker |
-| Go | 1.27.3 | |
+| Go | 1.27.5 | |
 | golangci-lint | 2.15.0 | Lint and format |
 | gitleaks | 8.30.1 | Secret scanning |
 | lefthook | 2.2.2 | Git hooks |
