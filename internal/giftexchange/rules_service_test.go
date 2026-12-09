@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
 )
 
 // ruleExpectation is one row of the rule table as the tests expect to read it.

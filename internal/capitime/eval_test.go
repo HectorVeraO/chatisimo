@@ -15,10 +15,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/HectorVeraO/chatisimo/internal/capitime"
-	"github.com/HectorVeraO/chatisimo/internal/platform/config"
-	"github.com/HectorVeraO/chatisimo/internal/platform/db"
-	"github.com/HectorVeraO/chatisimo/internal/platform/llm"
+	"github.com/codigos-cruzados/chatisimo/internal/capitime"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/config"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/db"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/llm"
 )
 
 // This file is the local evaluation of the arrival read. It is built only with the "eval" tag,

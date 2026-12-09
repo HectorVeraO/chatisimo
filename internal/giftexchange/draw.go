@@ -10,8 +10,8 @@ import (
 
 	"github.com/jackc/pgx/v5"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange/internal/draw"
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange/internal/store/db"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange/internal/draw"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange/internal/store/db"
 )
 
 // Draw assigns every active participant a recipient, moves the exchange to Drawn and queues one

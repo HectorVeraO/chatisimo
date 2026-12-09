@@ -10,7 +10,7 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/config"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/config"
 )
 
 // Runtime setting keys in platform.setting for Universidad Catolica Discord message templates.

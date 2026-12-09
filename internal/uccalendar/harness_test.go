@@ -16,11 +16,11 @@ import (
 
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/config"
-	"github.com/HectorVeraO/chatisimo/internal/platform/crypto"
-	"github.com/HectorVeraO/chatisimo/internal/platform/db"
-	"github.com/HectorVeraO/chatisimo/internal/platform/pgtest"
-	"github.com/HectorVeraO/chatisimo/internal/uccalendar"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/config"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/crypto"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/db"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/pgtest"
+	"github.com/codigos-cruzados/chatisimo/internal/uccalendar"
 )
 
 //go:embed testdata/*.json

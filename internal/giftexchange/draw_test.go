@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
 )
 
 // drawScene is an Open exchange with n participants joined. Its organizer is not one of them.

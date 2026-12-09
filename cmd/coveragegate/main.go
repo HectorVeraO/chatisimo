@@ -27,7 +27,7 @@ const (
 	exitUsage        = 2
 	exitFloorLowered = 3
 
-	defaultModule = "github.com/HectorVeraO/chatisimo"
+	defaultModule = "github.com/codigos-cruzados/chatisimo"
 
 	// maxLineBytes bounds one profile line; real lines are under 200 bytes.
 	maxLineBytes = 1 << 20

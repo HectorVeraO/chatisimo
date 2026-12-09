@@ -14,7 +14,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/llm"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/llm"
 )
 
 const testAPIKey = "synthetic-vertex-api-key-00000000"

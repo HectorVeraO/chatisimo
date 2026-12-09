@@ -3,8 +3,8 @@ package uccmd
 import (
 	"errors"
 
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/router"
-	"github.com/HectorVeraO/chatisimo/internal/uccalendar"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/router"
+	"github.com/codigos-cruzados/chatisimo/internal/uccalendar"
 )
 
 const (

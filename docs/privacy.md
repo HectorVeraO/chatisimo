@@ -6,7 +6,7 @@ title: Privacy Policy
 
 **Effective date:** November 1, 2026
 
-This Privacy Policy explains what data the **Chatisimo** Discord application ("the Bot", "we") collects, how that data is used and stored, which external services process it, and how you can delete it. Chatisimo's full source code is publicly auditable at [github.com/HectorVeraO/chatisimo](https://github.com/HectorVeraO/chatisimo).
+This Privacy Policy explains what data the **Chatisimo** Discord application ("the Bot", "we") collects, how that data is used and stored, which external services process it, and how you can delete it. Chatisimo's full source code is publicly auditable at [github.com/codigos-cruzados/chatisimo](https://github.com/codigos-cruzados/chatisimo).
 
 ## 1. Discord Permissions and What We Do Not Collect
 
@@ -72,7 +72,7 @@ You can remove data directly from Discord at any time:
 
 - **Clear UC server settings**: a member with `Manage Server` can run `/uc-config clear` (for `all`, `friend`, `channel`, or `locale`) to erase stored UC settings for that server immediately.
 - **Clear gift preferences or leave an exchange**: any participant can overwrite or blank out their `likes`, `dislikes`, and `details` via `/ge preferences`, or leave an open exchange via `/ge leave`; an organizer can cancel an exchange via `/ge cancel`.
-- **Full erasure request**: to request permanent deletion of all stored database records associated with your Discord user ID or a Discord server you manage, open an issue at [github.com/HectorVeraO/chatisimo/issues](https://github.com/HectorVeraO/chatisimo/issues) stating your Discord user ID or server ID (never include tokens or passwords). Verified deletion requests are completed within 30 days.
+- **Full erasure request**: to request permanent deletion of all stored database records associated with your Discord user ID or a Discord server you manage, open an issue at [github.com/codigos-cruzados/chatisimo/issues](https://github.com/codigos-cruzados/chatisimo/issues) stating your Discord user ID or server ID (never include tokens or passwords). Verified deletion requests are completed within 30 days.
 
 ## 7. Changes to This Policy
 
@@ -80,8 +80,8 @@ We may update this Privacy Policy when Chatisimo's features or data practices ch
 
 ## 8. Contact
 
-For privacy questions or data deletion requests, open an issue at [github.com/HectorVeraO/chatisimo/issues](https://github.com/HectorVeraO/chatisimo/issues).
+For privacy questions or data deletion requests, open an issue at [github.com/codigos-cruzados/chatisimo/issues](https://github.com/codigos-cruzados/chatisimo/issues).
 
 ---
 
-[Home](./) · [Terms of Service](./terms) · [GitHub Repository](https://github.com/HectorVeraO/chatisimo)
+[Home](./) · [Terms of Service](./terms) · [GitHub Repository](https://github.com/codigos-cruzados/chatisimo)

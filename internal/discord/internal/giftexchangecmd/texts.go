@@ -1,7 +1,7 @@
 package giftexchangecmd
 
 import (
-	"github.com/HectorVeraO/chatisimo/internal/platform/i18n"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/i18n"
 )
 
 // Locale identifies a BCP 47 language catalog of the Discord adapter.

@@ -6,7 +6,7 @@ import (
 
 	"pgregory.net/rapid"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
 )
 
 func TestRandomDropoutSequencesKeepAValidPermutationOrReopen(t *testing.T) {

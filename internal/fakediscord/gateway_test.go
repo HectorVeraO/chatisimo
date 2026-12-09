@@ -12,7 +12,7 @@ import (
 
 	"github.com/gorilla/websocket"
 
-	"github.com/HectorVeraO/chatisimo/internal/fakediscord"
+	"github.com/codigos-cruzados/chatisimo/internal/fakediscord"
 )
 
 const gatewayTimeout = 30 * time.Second

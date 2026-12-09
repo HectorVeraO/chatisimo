@@ -9,7 +9,7 @@ import (
 
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/crypto"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/crypto"
 )
 
 const (

@@ -12,7 +12,7 @@ import (
 
 	"github.com/disgoorg/disgo/handler"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
 )
 
 var errPanic = errors.New("router: handler panicked")

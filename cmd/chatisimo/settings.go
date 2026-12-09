@@ -8,11 +8,11 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/HectorVeraO/chatisimo/internal/capitime"
-	"github.com/HectorVeraO/chatisimo/internal/discord"
-	"github.com/HectorVeraO/chatisimo/internal/platform/config"
-	"github.com/HectorVeraO/chatisimo/internal/platform/llm"
-	"github.com/HectorVeraO/chatisimo/internal/uccalendar"
+	"github.com/codigos-cruzados/chatisimo/internal/capitime"
+	"github.com/codigos-cruzados/chatisimo/internal/discord"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/config"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/llm"
+	"github.com/codigos-cruzados/chatisimo/internal/uccalendar"
 )
 
 const (

@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/HectorVeraO/chatisimo/internal/uccalendar"
+	"github.com/codigos-cruzados/chatisimo/internal/uccalendar"
 )
 
 const ucInputErrorVocabulary = "uccalendar: invalid input: query window date clock slang_cache_ttl snowflake api_base_url locale banter_prompt " +

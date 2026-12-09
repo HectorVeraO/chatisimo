@@ -12,7 +12,7 @@ import (
 	"testing"
 	"testing/iotest"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/crypto"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/crypto"
 )
 
 func newKeyText(t *testing.T) string {

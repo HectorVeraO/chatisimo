@@ -10,10 +10,10 @@ import (
 	"testing"
 	"testing/fstest"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/db"
-	"github.com/HectorVeraO/chatisimo/internal/platform/pgtest"
-	"github.com/HectorVeraO/chatisimo/internal/uccalendar"
-	"github.com/HectorVeraO/chatisimo/internal/uccalendar/internal/store"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/db"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/pgtest"
+	"github.com/codigos-cruzados/chatisimo/internal/uccalendar"
+	"github.com/codigos-cruzados/chatisimo/internal/uccalendar/internal/store"
 )
 
 func listTables(t *testing.T, schema string) []string {

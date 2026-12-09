@@ -22,10 +22,10 @@ import (
 	"github.com/disgoorg/disgo/handler"
 	"github.com/disgoorg/disgo/rest"
 
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/router"
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/safegw"
-	"github.com/HectorVeraO/chatisimo/internal/fakediscord"
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/router"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/safegw"
+	"github.com/codigos-cruzados/chatisimo/internal/fakediscord"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
 )
 
 const (

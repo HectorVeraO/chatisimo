@@ -14,7 +14,7 @@ import (
 	"github.com/disgoorg/disgo/rest"
 	"github.com/disgoorg/snowflake/v2"
 
-	"github.com/HectorVeraO/chatisimo/internal/fakediscord"
+	"github.com/codigos-cruzados/chatisimo/internal/fakediscord"
 )
 
 // botHandlers are the listeners a test gives its real disgo client.

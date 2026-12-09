@@ -8,7 +8,7 @@ import (
 
 	"github.com/jackc/pgx/v5"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange/internal/store/db"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange/internal/store/db"
 )
 
 // requireNotOwnRecipient refuses an organizer who is also an active participant when they try to

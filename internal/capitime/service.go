@@ -12,7 +12,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/HectorVeraO/chatisimo/internal/capitime/internal/store"
+	"github.com/codigos-cruzados/chatisimo/internal/capitime/internal/store"
 )
 
 const (

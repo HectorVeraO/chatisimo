@@ -21,8 +21,8 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/config"
-	"github.com/HectorVeraO/chatisimo/internal/platform/db"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/config"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/db"
 )
 
 const (

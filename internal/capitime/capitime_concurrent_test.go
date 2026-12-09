@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/HectorVeraO/chatisimo/internal/capitime"
+	"github.com/codigos-cruzados/chatisimo/internal/capitime"
 )
 
 // TestHandleMessageKeepsTheTextsOfMessagesHandledAtOnce handles two messages of the target member

@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/config"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/config"
 )
 
 func TestSecretRendersRedactedEverywhere(t *testing.T) {

@@ -3,7 +3,7 @@ package discord
 import (
 	"fmt"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
 )
 
 // Discord JSON error codes after which a person can never be reached by DM.

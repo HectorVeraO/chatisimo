@@ -11,9 +11,9 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/config/internal/store"
-	"github.com/HectorVeraO/chatisimo/internal/platform/crypto"
-	"github.com/HectorVeraO/chatisimo/internal/platform/db"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/config/internal/store"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/crypto"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/db"
 )
 
 // PurposeSettings is the HKDF purpose of sealed settings.

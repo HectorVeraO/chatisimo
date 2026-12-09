@@ -10,7 +10,7 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/HectorVeraO/chatisimo/internal/uccalendar"
+	"github.com/codigos-cruzados/chatisimo/internal/uccalendar"
 )
 
 func TestSettings5MinuteTTLLiveUpdatesAndKillSwitch(t *testing.T) {

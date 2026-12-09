@@ -9,8 +9,8 @@ import (
 
 	"github.com/riverqueue/river"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/db"
-	"github.com/HectorVeraO/chatisimo/internal/platform/jobs"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/db"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/jobs"
 )
 
 const (

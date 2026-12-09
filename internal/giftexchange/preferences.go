@@ -9,7 +9,7 @@ import (
 
 	"github.com/jackc/pgx/v5"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange/internal/store/db"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange/internal/store/db"
 )
 
 // Preferences holds a participant's gift guidance for their assigned giver. Because preferences

@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	appdiscord "github.com/HectorVeraO/chatisimo/internal/discord"
+	appdiscord "github.com/codigos-cruzados/chatisimo/internal/discord"
 )
 
 func TestPublicUCTemplateValidatorsAcceptDefaultsAndRedactInvalidInputs(t *testing.T) {

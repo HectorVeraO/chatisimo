@@ -10,7 +10,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/llm"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/llm"
 )
 
 const (

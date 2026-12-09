@@ -15,12 +15,12 @@ import (
 	"github.com/jackc/pgx/v5/pgconn"
 	"github.com/jackc/pgx/v5/pgtype"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange/internal/store/db"
-	"github.com/HectorVeraO/chatisimo/internal/platform/config"
-	platformdb "github.com/HectorVeraO/chatisimo/internal/platform/db"
-	"github.com/HectorVeraO/chatisimo/internal/platform/jobs"
-	"github.com/HectorVeraO/chatisimo/internal/platform/pgtest"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange/internal/store/db"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/config"
+	platformdb "github.com/codigos-cruzados/chatisimo/internal/platform/db"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/jobs"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/pgtest"
 )
 
 const (

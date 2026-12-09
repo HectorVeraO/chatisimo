@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/HectorVeraO/chatisimo/internal/capitime"
+	"github.com/codigos-cruzados/chatisimo/internal/capitime"
 )
 
 func newTLSImageServer(t *testing.T, handler http.HandlerFunc) *httptest.Server {

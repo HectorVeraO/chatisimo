@@ -23,16 +23,16 @@ import (
 	"github.com/disgoorg/disgo/gateway"
 	"github.com/disgoorg/disgo/rest"
 
-	"github.com/HectorVeraO/chatisimo/internal/capitime"
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/capitimecmd"
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/giftexchangecmd"
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/render"
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/router"
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/safegw"
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/uccmd"
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
-	"github.com/HectorVeraO/chatisimo/internal/platform/config"
-	"github.com/HectorVeraO/chatisimo/internal/uccalendar"
+	"github.com/codigos-cruzados/chatisimo/internal/capitime"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/capitimecmd"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/giftexchangecmd"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/render"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/router"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/safegw"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/uccmd"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/config"
+	"github.com/codigos-cruzados/chatisimo/internal/uccalendar"
 )
 
 const (

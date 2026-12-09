@@ -18,8 +18,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/HectorVeraO/chatisimo/internal/fakediscord"
-	"github.com/HectorVeraO/chatisimo/internal/platform/pgtest"
+	"github.com/codigos-cruzados/chatisimo/internal/fakediscord"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/pgtest"
 )
 
 const (

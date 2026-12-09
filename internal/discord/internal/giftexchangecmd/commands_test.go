@@ -7,8 +7,8 @@ import (
 	"testing"
 	"unicode/utf8"
 
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/giftexchangecmd"
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/giftexchangecmd"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
 )
 
 // Discord's option types.

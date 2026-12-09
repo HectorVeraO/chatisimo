@@ -10,8 +10,8 @@ import (
 
 	"github.com/disgoorg/disgo/discord"
 
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/render"
-	"github.com/HectorVeraO/chatisimo/internal/uccalendar"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/render"
+	"github.com/codigos-cruzados/chatisimo/internal/uccalendar"
 )
 
 const (

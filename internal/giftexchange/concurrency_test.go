@@ -5,7 +5,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
 )
 
 // racing runs every call at once, released together, and returns their errors in call order.

@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/HectorVeraO/chatisimo/internal/fakediscord"
+	"github.com/codigos-cruzados/chatisimo/internal/fakediscord"
 )
 
 // Texts of the organizer's replies, copied from the adapter's texts so a change to them is seen

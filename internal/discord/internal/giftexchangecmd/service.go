@@ -3,7 +3,7 @@ package giftexchangecmd
 import (
 	"context"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
 )
 
 // Service is the part of the giftexchange module the handlers call. *giftexchange.Service

@@ -4,7 +4,7 @@ import (
 	_ "embed"
 	"sync"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/i18n"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/i18n"
 )
 
 //go:embed catalog_en_us.json

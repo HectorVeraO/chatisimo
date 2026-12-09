@@ -5,7 +5,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/HectorVeraO/chatisimo/internal/fakediscord"
+	"github.com/codigos-cruzados/chatisimo/internal/fakediscord"
 )
 
 type visibilityWorld struct {

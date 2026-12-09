@@ -3,7 +3,7 @@ package uccalendar
 import (
 	"time"
 
-	"github.com/HectorVeraO/chatisimo/internal/uccalendar/internal/espn"
+	"github.com/codigos-cruzados/chatisimo/internal/uccalendar/internal/espn"
 )
 
 type resolvedQuery struct {

@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
 )
 
 func TestConcurrentDropoutsKeepAValidPermutationOrReopen(t *testing.T) {

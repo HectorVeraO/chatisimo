@@ -14,7 +14,7 @@ import (
 	"github.com/disgoorg/disgo/gateway"
 	"github.com/gorilla/websocket"
 
-	"github.com/HectorVeraO/chatisimo/internal/discord/internal/safegw"
+	"github.com/codigos-cruzados/chatisimo/internal/discord/internal/safegw"
 )
 
 const testBotToken = "synthetic-bot-token"

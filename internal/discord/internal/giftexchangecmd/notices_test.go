@@ -11,7 +11,7 @@ import (
 
 	"github.com/disgoorg/disgo/discord"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
 )
 
 const (

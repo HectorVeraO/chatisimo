@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/HectorVeraO/chatisimo/internal/giftexchange"
+	"github.com/codigos-cruzados/chatisimo/internal/giftexchange"
 )
 
 // cycleDrawn is a drawn exchange of n participants in which people[i] gives to people[(i+1)%n].

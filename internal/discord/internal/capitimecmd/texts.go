@@ -9,7 +9,7 @@ import (
 
 	"github.com/disgoorg/disgo/discord"
 
-	"github.com/HectorVeraO/chatisimo/internal/platform/i18n"
+	"github.com/codigos-cruzados/chatisimo/internal/platform/i18n"
 )
 
 //go:embed catalog_es_cl.json
